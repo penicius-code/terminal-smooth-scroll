@@ -82,7 +82,7 @@ Edit the `CONFIG` block at the top of `terminal-smooth-scroll.py`:
 
 | What | Result |
 |---|---|
-| Use | Built and used on the author's PC, 2026-11-13. No written test record. |
+| Use | Built and used on the author's PC, 2026-11-13. Tested, not extensively. |
 | Automated check | `test-smooth.py` starts the script, opens a throw-away Terminal window with 2,000 lines, simulates a wheel notch, a Ctrl+Alt+PgUp glide with Esc, and a Ctrl + middle-click autoscroll, and compares screenshots. It needs a desktop session (leave mouse and keyboard alone for about 12 s), so it does not run in CI. It was run on the author's PC (its screenshots exist); no pass / fail result was written down. |
 | CI | Python syntax and undefined-name check (ruff). |
 
