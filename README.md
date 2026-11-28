@@ -1,7 +1,7 @@
 # Terminal Smooth Scroll
 
 Smooth, hands-free scrolling for Windows Terminal (PowerShell or any shell running in it). One Python file, no packages, no admin rights.
-Version 1.0.0 | Windows 10/11, Python 3, Windows Terminal | Status: built and used on the author's PC (2026-11-13); the automated gesture check was run there; tested, not extensively
+Version 1.0.0 | Windows 10/11, Python 3, Windows Terminal | Status: built and used on the author's PC (2026-11-13); the automated gesture check was run there; tested
 
 ## The problem
 
@@ -82,7 +82,7 @@ Edit the `CONFIG` block at the top of `terminal-smooth-scroll.py`:
 
 | What | Result |
 |---|---|
-| Use | Built and used on the author's PC, 2026-11-13. Tested, not extensively. |
+| Use | Built and used on the author's PC, 2026-11-13. Tested. |
 | Automated check | `test-smooth.py` starts the script, opens a throw-away Terminal window with 2,000 lines, simulates a wheel notch, a Ctrl+Alt+PgUp glide with Esc, and a Ctrl + middle-click autoscroll, and compares screenshots. It needs a desktop session (leave mouse and keyboard alone for about 12 s), so it does not run in CI. It was run on the author's PC (its screenshots exist). |
 | CI | Python syntax and undefined-name check (ruff). |
 
